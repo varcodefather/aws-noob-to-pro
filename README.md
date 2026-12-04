@@ -1,0 +1,9 @@
+# AWS Noob to Pro
+
+Practical AWS learning and original certification practice from [varCodeFather](https://www.youtube.com/@varCodeFather).
+
+## Tutorials
+
+- [Cloud Practitioner: 12 practice questions explained](01-cloud-practitioner-practice/README.md) — try the questions first, then compare the explained answers.
+
+Each tutorial has its own folder. These materials are independent study aids, not official exam content. Check linked AWS documentation for current details.
