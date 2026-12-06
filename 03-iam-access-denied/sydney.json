@@ -1,0 +1,9 @@
+[
+  {
+    "ContextKeyName": "aws:RequestedRegion",
+    "ContextKeyValues": [
+      "ap-southeast-2"
+    ],
+    "ContextKeyType": "string"
+  }
+]

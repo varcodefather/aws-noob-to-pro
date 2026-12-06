@@ -1,0 +1,9 @@
+[
+  {
+    "ContextKeyName": "aws:RequestedRegion",
+    "ContextKeyValues": [
+      "us-east-1"
+    ],
+    "ContextKeyType": "string"
+  }
+]
