@@ -4,7 +4,7 @@ Build two tagged SQS standard queues in `ap-southeast-2`, send fixed sample mess
 
 ## Scope and cost
 
-Lab creates two queues only: one main queue and one DLQ. Main queue uses 120-second visibility timeout and two-second long polling; DLQ retains messages for 86,400 seconds. Both queues explicitly enable SQS-managed server-side encryption. Lab creates no IAM resources, KMS keys, compute, buckets, or other AWS resources. Requests and stored messages can incur AWS charges. This lab cannot guarantee a zero bill. Delete queues with `down` when finished.
+Lab creates two queues only: one main queue and one DLQ. Main queue uses 120-second visibility timeout and two-second long polling; DLQ retains messages for 86,400 seconds. Both queues explicitly enable SQS-managed server-side encryption. Lab creates no IAM resources, KMS keys, compute, buckets, or other AWS resources. SQS requests and applicable data transfer can incur AWS charges. This lab cannot guarantee a zero bill. Delete queues with `down` when finished.
 
 ## Prepare
 
