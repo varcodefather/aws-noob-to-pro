@@ -1,0 +1,88 @@
+[
+  {
+    "product": {
+      "productFamily": "NAT Gateway",
+      "attributes": {
+        "regionCode": "ap-southeast-2",
+        "servicecode": "AmazonEC2",
+        "groupDescription": "Charge for per GB data processed by NatGateways",
+        "usagetype": "APS2-NatGateway-Bytes",
+        "locationType": "AWS Region",
+        "location": "Asia Pacific (Sydney)",
+        "servicename": "Amazon Elastic Compute Cloud",
+        "operation": "NatGateway",
+        "group": "NGW:NatGateway"
+      },
+      "sku": "KSHYFCUNWFSUXCAV"
+    },
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "KSHYFCUNWFSUXCAV.JRTCKXETXF": {
+          "priceDimensions": {
+            "KSHYFCUNWFSUXCAV.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB",
+              "endRange": "Inf",
+              "description": "$0.059 per GB Data Processed by NAT Gateways",
+              "appliesTo": [],
+              "rateCode": "KSHYFCUNWFSUXCAV.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0590000000"
+              }
+            }
+          },
+          "sku": "KSHYFCUNWFSUXCAV",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261203190139",
+    "publicationDate": "2026-12-03T19:01:39Z"
+  },
+  {
+    "product": {
+      "productFamily": "NAT Gateway",
+      "attributes": {
+        "regionCode": "ap-southeast-2",
+        "servicecode": "AmazonEC2",
+        "groupDescription": "Hourly charge for NAT Gateways",
+        "usagetype": "APS2-NatGateway-Hours",
+        "locationType": "AWS Region",
+        "location": "Asia Pacific (Sydney)",
+        "servicename": "Amazon Elastic Compute Cloud",
+        "operation": "NatGateway",
+        "group": "NGW:NatGateway"
+      },
+      "sku": "NUKV5QPTHVFBW7DE"
+    },
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "NUKV5QPTHVFBW7DE.JRTCKXETXF": {
+          "priceDimensions": {
+            "NUKV5QPTHVFBW7DE.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "$0.059 per NAT Gateway Hour",
+              "appliesTo": [],
+              "rateCode": "NUKV5QPTHVFBW7DE.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0590000000"
+              }
+            }
+          },
+          "sku": "NUKV5QPTHVFBW7DE",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261203190139",
+    "publicationDate": "2026-12-03T19:01:39Z"
+  }
+]

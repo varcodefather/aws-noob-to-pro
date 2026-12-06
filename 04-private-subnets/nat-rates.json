@@ -1,0 +1,47 @@
+{
+  "source_checked_on": "2026-12-06",
+  "currency": "USD",
+  "region_code": "ap-southeast-2",
+  "region_name": "Asia Pacific (Sydney)",
+  "service_code": "AmazonEC2",
+  "product_family": "NAT Gateway",
+  "operation": "NatGateway",
+  "source_catalog": {
+    "kind": "AWS Price List API result",
+    "input_file": "nat-price-source.json",
+    "version": "20261203190139",
+    "publication_date": "2026-12-03T19:01:39Z",
+    "effective_date": "2026-12-01T00:00:00Z",
+    "documentation": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/price-changes.html",
+    "query": {
+      "api": "AWS Price List GetProducts",
+      "service_code": "AmazonEC2",
+      "regionCode": "ap-southeast-2",
+      "productFamily": "NAT Gateway",
+      "selected_operation": "NatGateway"
+    }
+  },
+  "rates": {
+    "gateway_hour": {
+      "sku": "NUKV5QPTHVFBW7DE",
+      "usage_type": "APS2-NatGateway-Hours",
+      "unit": "Hrs",
+      "price_per_unit_usd": "0.0590000000",
+      "description": "$0.059 per NAT Gateway Hour",
+      "effective_date": "2026-12-01T00:00:00Z"
+    },
+    "data_processed": {
+      "sku": "KSHYFCUNWFSUXCAV",
+      "usage_type": "APS2-NatGateway-Bytes",
+      "unit": "GB",
+      "price_per_unit_usd": "0.0590000000",
+      "description": "$0.059 per GB Data Processed by NAT Gateways",
+      "effective_date": "2026-12-01T00:00:00Z"
+    }
+  },
+  "notes": [
+    "Rates are on-demand list rates from source catalog, before credits or tax.",
+    "This calculator models NAT gateway hours and data processing only; it is not a bill estimate.",
+    "AWS bills partial NAT Gateway-hours as full hours; calculator rounds positive partial hours up per gateway."
+  ]
+}

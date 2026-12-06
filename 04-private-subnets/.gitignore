@@ -1,0 +1,7 @@
+lab-state.json
+.lab-state.json.*.tmp
+lab.env
+.lab.env.*.tmp
+cleanup-receipt.json
+.cleanup-receipt.json.*.tmp
+__pycache__/
