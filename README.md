@@ -9,3 +9,5 @@ Practical AWS learning and original certification practice from [varCodeFather](
 Each tutorial has its own folder. These materials are independent study aids, not official exam content. Check linked AWS documentation for current details.
 
 - [SQS retries and dead-letter queues](05-sqs-retries/): receive, release, acknowledge, isolate failed jobs and clean up.
+
+- [SNS fan-out and raw delivery](06-sns-fanout/): publish once, verify independent deliveries, then compare raw JSON and SNS envelopes.
