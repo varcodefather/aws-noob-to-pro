@@ -11,3 +11,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [SQS retries and dead-letter queues](05-sqs-retries/): receive, release, acknowledge, isolate failed jobs and clean up.
 
 - [SNS fan-out and raw delivery](06-sns-fanout/): publish once, verify independent deliveries, then compare raw JSON and SNS envelopes.
+
+- [S3 versioning recovery](07-s3-versioning/): recover a deleted object and retrieve an earlier version.
