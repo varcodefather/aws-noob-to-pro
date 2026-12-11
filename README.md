@@ -13,3 +13,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [SNS fan-out and raw delivery](06-sns-fanout/): publish once, verify independent deliveries, then compare raw JSON and SNS envelopes.
 
 - [S3 versioning recovery](07-s3-versioning/): recover a deleted object and retrieve an earlier version.
+
+- [Ten security checks](08-security-checks/): review app access and verify a clean PostgreSQL restore.

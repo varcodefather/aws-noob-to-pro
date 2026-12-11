@@ -1,0 +1,43 @@
+name: aws-security-checks-lab
+
+services:
+  db:
+    image: postgres:17.12-alpine
+    environment:
+      POSTGRES_DB: security_lab
+      POSTGRES_USER: lab_admin
+      POSTGRES_PASSWORD: local_lab_admin_only
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/10-init.sql:ro
+    networks:
+      - backend
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lab_admin -d security_lab"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+
+  app:
+    build: ./app
+    environment:
+      DB_HOST: db
+      DB_NAME: security_lab
+      DB_USER: lab_app
+      DB_PASSWORD: local_lab_app_only
+    ports:
+      - "127.0.0.1:8088:8080"
+    networks:
+      - backend
+      - host_access
+    depends_on:
+      db:
+        condition: service_healthy
+
+networks:
+  backend:
+    internal: true
+  host_access:
+
+volumes:
+  postgres_data:
