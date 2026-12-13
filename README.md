@@ -15,3 +15,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [S3 versioning recovery](07-s3-versioning/): recover a deleted object and retrieve an earlier version.
 
 - [Ten security checks](08-security-checks/): review app access and verify a clean PostgreSQL restore.
+
+- [RDS failover and read replicas](09-rds-failover/) — trace order 42 through a local Python simulation.
