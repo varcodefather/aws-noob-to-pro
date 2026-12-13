@@ -17,3 +17,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [Ten security checks](08-security-checks/): review app access and verify a clean PostgreSQL restore.
 
 - [RDS failover and read replicas](09-rds-failover/) — trace order 42 through a local Python simulation.
+
+- [Lambda and SQS batch failures](10-lambda-batches/) — compare batch retries and duplicate coffee orders.
