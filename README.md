@@ -23,3 +23,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [DynamoDB conditional writes](11-dynamodb-seat/) — stop two customers claiming the same seat.
 
 - [CloudWatch alarms](12-cloudwatch-alarms/) — compare two alarm settings across six minutes.
+
+- [Lambda canary deployments](13-lambda-canary/) — test weighted routing and roll back a faulty quote.
