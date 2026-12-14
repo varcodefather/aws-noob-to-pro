@@ -1,5 +1,7 @@
 # Lambda alias canary and rollback
 
+[Follow the full workshop](LAB.md) with `python3 lab.py reset`. Use a fresh folder for the lab.
+
 Run `python3 simulate.py`. Python 3.10+ uses only the standard library. No AWS account needed. This deterministic
 local model sends calls through alias `live`: version 41 gets remaining traffic;
 version 42 gets configured 10% weight. Version 42 has bug: it adds $5 postage
