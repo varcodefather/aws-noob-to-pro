@@ -25,3 +25,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [CloudWatch alarms](12-cloudwatch-alarms/) — compare two alarm settings across six minutes.
 
 - [Lambda canary deployments](13-lambda-canary/) — test weighted routing and roll back a faulty quote.
+
+- [Step Functions checkout](14-step-functions/) — test retries, duplicate charges and manual review.

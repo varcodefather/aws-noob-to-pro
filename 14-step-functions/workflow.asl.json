@@ -1,0 +1,83 @@
+{
+  "Comment": "Checkout Standard workflow; deploy type is selected separately.",
+  "StartAt": "ChargePayment",
+  "States": {
+    "ChargePayment": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {
+        "FunctionName": "arn:aws:lambda:REGION:ACCOUNT:function:charge-order",
+        "Payload": {
+          "orderId.$": "$.orderId",
+          "amount.$": "$.amount",
+          "idempotencyKey.$": "$.orderId"
+        }
+      },
+      "ResultSelector": {
+        "status.$": "$.Payload.status",
+        "chargeId.$": "$.Payload.chargeId"
+      },
+      "ResultPath": "$.payment",
+      "Retry": [
+        {
+          "ErrorEquals": ["TransientError"],
+          "IntervalSeconds": 1,
+          "MaxAttempts": 2,
+          "BackoffRate": 2.0
+        }
+      ],
+      "Catch": [
+        {
+          "ErrorEquals": ["PaymentDeclined"],
+          "ResultPath": "$.payment",
+          "Next": "RoutePayment"
+        },
+        {
+          "ErrorEquals": ["States.ALL"],
+          "ResultPath": "$.payment",
+          "Next": "RoutePayment"
+        }
+      ],
+      "Next": "RoutePayment"
+    },
+    "RoutePayment": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "And": [
+            {"Variable": "$.payment.status", "IsPresent": true},
+            {"Variable": "$.payment.status", "StringEquals": "APPROVED"}
+          ],
+          "Next": "FulfillOrder"
+        },
+        {
+          "And": [
+            {"Variable": "$.payment.Error", "IsPresent": true},
+            {"Variable": "$.payment.Error", "StringEquals": "PaymentDeclined"}
+          ],
+          "Next": "RejectOrder"
+        },
+        {
+          "Variable": "$.payment.Error",
+          "IsPresent": true,
+          "Next": "ManualReview"
+        }
+      ],
+      "Default": "UnexpectedPaymentResult"
+    },
+    "FulfillOrder": {
+      "Type": "Succeed"
+    },
+    "RejectOrder": {
+      "Type": "Succeed"
+    },
+    "ManualReview": {
+      "Type": "Succeed"
+    },
+    "UnexpectedPaymentResult": {
+      "Type": "Fail",
+      "Error": "UnexpectedPaymentResult",
+      "Cause": "Payment task returned unrecognized result"
+    }
+  }
+}
