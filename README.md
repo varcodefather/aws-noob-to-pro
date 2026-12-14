@@ -21,3 +21,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [Lambda and SQS batch failures](10-lambda-batches/) — compare batch retries and duplicate coffee orders.
 
 - [DynamoDB conditional writes](11-dynamodb-seat/) — stop two customers claiming the same seat.
+
+- [CloudWatch alarms](12-cloudwatch-alarms/) — compare two alarm settings across six minutes.
