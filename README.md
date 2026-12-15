@@ -27,3 +27,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [Lambda canary deployments](13-lambda-canary/) — test weighted routing and roll back a faulty quote.
 
 - [Step Functions checkout](14-step-functions/) — test retries, duplicate charges and manual review.
+
+- [Git bisect and S3](15-git-bisect-s3/) — trace a Lambda filename regression locally.

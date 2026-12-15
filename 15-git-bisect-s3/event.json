@@ -1,0 +1,8 @@
+{
+  "Records": [{
+    "s3": {
+      "bucket": {"name": "example-invoices"},
+      "object": {"key": "May+invoice.csv"}
+    }
+  }]
+}
