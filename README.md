@@ -29,3 +29,5 @@ Each tutorial has its own folder. These materials are independent study aids, no
 - [Step Functions checkout](14-step-functions/) — test retries, duplicate charges and manual review.
 
 - [Git bisect and S3](15-git-bisect-s3/) — trace a Lambda filename regression locally.
+
+- [Terraform test and SQS](16-terraform-test/) — catch retention bugs with five mocked tests.
