@@ -1,0 +1,20 @@
+{
+  "source": "aws.s3",
+  "detail-type": "Object Deleted",
+  "detail": {
+    "bucket": {
+      "name": "lab-ingest"
+    },
+    "object": {
+      "key": "uploads/january.csv"
+    }
+  },
+  "version": "0",
+  "id": "127abac2-d85d-50b9-9676-5bee46d3d85c",
+  "account": "123456789012",
+  "region": "ap-southeast-2",
+  "time": "2026-12-17T00:00:00Z",
+  "resources": [
+    "arn:aws:s3:::lab-ingest"
+  ]
+}

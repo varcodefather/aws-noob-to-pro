@@ -1,0 +1,20 @@
+{
+  "source": "aws.s3",
+  "detail-type": "Object Created",
+  "detail": {
+    "bucket": {
+      "name": "lab-ingest"
+    },
+    "object": {
+      "key": "uploads/january.csv"
+    }
+  },
+  "version": "0",
+  "id": "a430fa8c-9f00-512c-8e00-45510b25127f",
+  "account": "123456789012",
+  "region": "ap-southeast-2",
+  "time": "2026-12-17T00:00:00Z",
+  "resources": [
+    "arn:aws:s3:::lab-ingest"
+  ]
+}
